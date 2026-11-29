@@ -33,3 +33,7 @@ This page lists community applications or tools that can be used alongside Komga
 ## Seenr
 
 > [Seenr](https://seenr.app/en/integrations/komga) is a free tracker for series, movies, books, games and podcasts. Link your Komga server with an API key and every book, manga or comic you finish in Komga (its reader, an OPDS app, Kobo or KOReader) is checked off in your Seenr library, dated.
+
+## Tankō
+
+> [Tankō](https://apps.apple.com/app/id6838071864) is a comic, manga, book and audiobook reader for iPhone and iPad that browses and downloads from your Komga server over OPDS and keeps your read progress in step with it.
