@@ -9,7 +9,6 @@ const darkCodeTheme = themes.dracula
 
 const config: Config = {
     title: 'Komga',
-    tagline: 'A media server for your comics, mangas, BDs, magazines and eBooks',
     favicon: 'img/favicon.ico',
 
     // Set the production url of your site here

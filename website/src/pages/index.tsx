@@ -6,7 +6,7 @@ import Layout from '@theme/Layout'
 import HomepageFeatures from '@site/src/components/HomepageFeatures'
 
 import styles from './index.module.css'
-import Translate, {translate} from '@docusaurus/Translate'
+import Translate from '@docusaurus/Translate'
 
 function HomepageHeader () {
     const { siteConfig } = useDocusaurusContext()
@@ -15,7 +15,13 @@ function HomepageHeader () {
             <div className="container">
                 <img src="img/logo.svg" width="300px"/>
                 <h1 className="hero__title">{siteConfig.title}</h1>
-                <p className="hero__subtitle">{siteConfig.tagline}</p>
+                <p className="hero__subtitle">
+                    <Translate
+                        id="homepage.tagline"
+                        description="The homepage hero tagline">
+                        A media server for your comics, mangas, BDs, magazines and eBooks
+                    </Translate>
+                </p>
                 <div className={styles.buttons}>
                     <Link
                         className="button button--primary button--lg margin--sm"
