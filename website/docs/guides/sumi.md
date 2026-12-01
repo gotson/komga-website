@@ -17,18 +17,18 @@ You need iOS or iPadOS 15.1 or later and a Komga server that your device can rea
 1. Download Sumi from the [App Store](https://apps.apple.com/app/apple-store/id6777730252?pt=129005256&ct=komga-docs&mt=8).
 2. Open the **Browse** tab and, under **Add a source**, tap **My server**.
 3. Under **Komga Server**, enter the server address, such as `https://komga.example.com`, or `192.168.1.10:25600` on your local network. An address typed without a scheme uses https, except on the local network; a public server must use https.
-4. Enter your Komga **Email** and **Password**, then tap **Connect**.
+4. Enter your Komga **Email** and **Password**, or tap **API key** and paste an API key created in your account settings in Komga's web interface (Komga 1.20.0 or later). Then tap **Connect**.
 5. Your series appear in the **Komga Library**.
 
-The password is kept in the iOS Keychain and is never synced with iCloud.
+The password or API key is kept in the iOS Keychain and is never synced with iCloud.
 
 ## Features {#features}
 
-- Paged reading, right-to-left or left-to-right, or vertical scroll; two pages side by side on iPad and in landscape.
+- Paged reading, right-to-left or left-to-right, or vertical scroll; two pages side by side in a wide window, such as an iPad in landscape.
+- Comic read progress is sent back to Komga as you read: a finished book is marked as read, a book marked read or unread in Sumi is marked so in Komga, and a book opens at the page reached in another reader when that is more recent. Without a connection, progress waits on the device and is sent later; nothing is sent in incognito mode.
 - EPUB novels open in a text reader, Japanese vertical text included, and their position is shared with Komga 1.9.0 and later.
-- Comic read progress stays on the device, and on your other devices with iCloud sync; it is not sent back to Komga yet.
-- Also reads your own CBZ, CBR, ZIP, EPUB and PDF files, opened from Files, AirDrop or Mail.
-- Free to read and stream. The Fine Press subscription adds offline downloads, iCloud sync, read aloud and on-device translation for novels, and more themes.
+- Also reads your own CBZ, CBR, ZIP, EPUB and PDF files, opened from Files, AirDrop or Mail, and OPDS catalogs.
+- Free to read and stream, read progress and API keys included. The Fine Press subscription adds offline downloads, iCloud sync, read aloud and on-device translation for novels, and more themes.
 
 ## Useful links {#links}
 
