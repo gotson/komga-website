@@ -137,6 +137,7 @@ const sidebars = {
                         'guides/kava',
                         'guides/gutter',
                         'guides/binge',
+                        'guides/taptap',
                     ],
                 },
                 'guides/theme',
