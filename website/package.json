@@ -21,7 +21,7 @@
     "mock-api-docs": "mkdir -p ./docs/openapi && cp mockSidebar.js ./docs/openapi/sidebar.js"
   },
   "dependencies": {
-    "@crowdin/cli": "^4.14.2",
+    "@crowdin/cli": "^5.6.1",
     "@docusaurus/core": "^3.10.2",
     "@docusaurus/faster": "^3.10.2",
     "@docusaurus/plugin-ideal-image": "^3.10.2",
