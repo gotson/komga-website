@@ -33,5 +33,6 @@ The password or API key is kept in the iOS Keychain and is never synced with iCl
 ## Useful links {#links}
 
 - [App Store](https://apps.apple.com/app/apple-store/id6777730252?pt=129005256&ct=komga-docs&mt=8) — Download Sumi
+- [Komga and OPDS](https://sumi-reader.com/sumi-web/komga) — Sumi with your server
 - [Website](https://sumi-reader.com/sumi-web/) — How Sumi works
 - [Support](https://sumi-reader.com/sumi-web/support) — Questions and bug reports
