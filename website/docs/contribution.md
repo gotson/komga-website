@@ -44,7 +44,7 @@ Want to help translate the documentation to your language ? You can easily help 
 * [Notifications](https://support.crowdin.com/account-notifications/)
 
 ## Donation
-If you can't contribute code, but you still wish to help, then you can choose to contribute financially by using the buttons below, or going directly to any of those platforms:
+You can choose to contribute financially through any of those platforms:
 - [Open Collective](https://opencollective.com/komga)
 - [Ko-Fi](https://ko-fi.com/gotson)
 - [Github Sponsors](https://github.com/sponsors/gotson)
