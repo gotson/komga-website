@@ -1,7 +1,7 @@
 # Install via AUR (Arch User Repository)
 
-:::warning
-This method is not officially supported.
+:::info[THIRD-PARTY SUPPORT]
+This installation method is maintained by third parties and is not officially supported. Please direct any issues to its maintainers.
 :::
 
 Komga is available as an [AUR](https://aur.archlinux.org/packages/komga/) package.

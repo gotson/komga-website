@@ -1,7 +1,7 @@
 # Run on Kubernetes with Helm
 
-:::warning
-This method is not officially supported.
+:::info[THIRD-PARTY SUPPORT]
+This installation method is maintained by third parties and is not officially supported. Please direct any issues to its maintainers.
 :::
 
 A community-maintained Helm chart for Komga is available from [HelmForge](https://github.com/helmforgedev/charts/tree/main/charts/komga).

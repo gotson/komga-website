@@ -1,7 +1,7 @@
 # Install via Powershell script
 
-:::warning
-This method is not officially supported.
+:::info[THIRD-PARTY SUPPORT]
+This installation method is maintained by third parties and is not officially supported. Please direct any issues to its maintainers.
 :::
 
 A [Powershell script](https://github.com/losslesspng/SetUpKomgaJava) to get up and running with Komga.

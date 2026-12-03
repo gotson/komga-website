@@ -1,7 +1,7 @@
 # Run with PikaPods
 
-:::warning
-This method is not officially supported.
+:::info[THIRD-PARTY SUPPORT]
+This installation method is maintained by third parties and is not officially supported. Please direct any issues to its maintainers.
 :::
 
 PikaPods offers managed hosting for Komga and shares part of the revenue back to the project. From $2.9/month with $5 free welcome credit.

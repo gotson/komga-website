@@ -1,7 +1,7 @@
 # Install via Scoop
 
-:::warning
-This method is not officially supported.
+:::info[THIRD-PARTY SUPPORT]
+This installation method is maintained by third parties and is not officially supported. Please direct any issues to its maintainers.
 :::
 
 Komga is available in [Scoop](https://github.com/ScoopInstaller/Scoop)'s [extras](https://github.com/ScoopInstaller/Extras) bucket.

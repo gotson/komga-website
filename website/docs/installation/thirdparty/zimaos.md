@@ -1,7 +1,7 @@
 # Run on ZimaOS
 
-:::warning
-This method is not officially supported. Support is provided by the ZimaOS team — see [Need Help](#need-help) below.
+:::info[THIRD-PARTY SUPPORT]
+This installation method is maintained by third parties and is not officially supported. Please direct any issues to its [maintainers](#need-help).
 :::
 
 This guide covers installing and using Komga on [ZimaOS](https://www.zimaspace.com/zimaos?utm_source=komga&utm_medium=docs&utm_campaign=zimaos_integration). Komga is natively supported in the ZimaOS App Catalog and can be installed in just a few minutes.

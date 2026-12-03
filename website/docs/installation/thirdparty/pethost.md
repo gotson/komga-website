@@ -1,7 +1,7 @@
 # Run on Pethost
 
-:::warning
-This method is not officially supported.
+:::info[THIRD-PARTY SUPPORT]
+This installation method is maintained by third parties and is not officially supported. Please direct any issues to its maintainers.
 :::
 
 [Pethost](https://pethost.dev) runs Komga from a one-click template, with HTTPS on its own address and volumes for the configuration and your books.
