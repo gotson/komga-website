@@ -4,10 +4,10 @@
 
 ## Adding your Komga server {#add-server}
 
-1. Download Glimshelf from the [App Store](https://apps.apple.com/us/app/glimshelf/id6802456311).
+1. Download Glimshelf from the [App Store](https://apps.apple.com/app/id6802456311).
 2. Open **Settings** → **Manage Servers**, tap **+**, and choose **Komga**.
 3. Enter the base address you use to open Komga in a browser, including the scheme and any path prefix. Use an address reachable from your device, not a link to a book, library, or OPDS feed.
-4. Enter a Komga API key or sign in with your Komga username and password.
+4. If you use single sign-on, open **Account settings** → **API keys** in the Komga web interface and create a key for Glimshelf. Choose **API Key** in Glimshelf and paste the key. You can also connect with your Komga username and password.
 5. Tap **Save**. Connection Doctor checks the connection before adding the server. If a check fails, it shows which step needs attention.
 
 ## Reading and offline use {#reading}
