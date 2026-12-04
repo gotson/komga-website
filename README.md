@@ -7,6 +7,13 @@
 
 Pull requests are welcome. For major changes, please open an issue first to discuss what you would like to change, or come have a chat on Discord.
 
+### Third-Party Applications
+
+Contributions adding or updating third-party applications are only accepted if the application meets all of the following criteria:
+
+- **Native Komga REST API:** Must integrate directly with the native Komga REST API (OPDS-only clients are not accepted).
+- **Free core functionality:** Paid-only apps without a free tier are not accepted. If the application offers paid or premium features, all browsing and reading features must remain completely free without paywalls or restrictions.
+
 ## Repositories
 
 * [Komga](https://github.com/gotson/komga/)
