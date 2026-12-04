@@ -54,7 +54,6 @@ const sidebars = {
                         'installation/thirdparty/pikapods',
                         'installation/thirdparty/scoop',
                         'installation/thirdparty/powershell-script',
-                        'installation/thirdparty/freenas',
                         'installation/thirdparty/truenas',
                         'installation/thirdparty/qnap',
                         'installation/thirdparty/aur',
