@@ -59,9 +59,9 @@ const sidebars = {
                         'installation/thirdparty/aur',
                         'installation/thirdparty/hostim',
                         'installation/thirdparty/pethost',
-                        'installation/thirdparty/weeny-cloud',
                         'installation/thirdparty/zimaos',
                         'installation/thirdparty/simafri',
+                        'installation/thirdparty/weeny-cloud',
                     ],
                 },
                 {
