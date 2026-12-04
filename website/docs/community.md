@@ -26,7 +26,8 @@ This page lists third party applications that can be used alongside Komga.
 | [Komelia](https://github.com/Snd-R/Komelia)                              | Android, Windows, Linux             | Free, Open source |
 | [Mihon - Keiyoushi extension for Komga](https://keiyoushi.github.io/)    | Android                             | Free, Open source |
 | [MangaBox](https://zpaolo11x.github.io/mangabox/)                        | Windows, macOS, Linux, iOS, Android | Free, Open source |
-| [KMReader](https://kmworks.date/reader/)                                 | Android                             | Free, Open source |
+| [KMReader](https://kmworks.date/reader/)                                 | iOS, macOS, tvOS                    | Free, Open source |
+| [KMReader (Android)](https://github.com/kmworks/kmreader-android)        | Android                             | Free, Open source |
 | [Koharia](https://github.com/Mister-album/Koharia)                       | Android                             | Free, Open source |
 | [Apex Comics](https://apex-comics.uppr.be)                               | Android                             | Freemium          |
 | [CDisplayEx](https://www.cdisplayex.com/mobile/)                         | Android                             | Paid*             |
