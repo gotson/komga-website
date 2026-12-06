@@ -115,6 +115,7 @@ const sidebars = {
                         'guides/webreader-epub',
                         'guides/kobo',
                         'guides/koreader',
+                        'guides/glimshelf',
                         'guides/opds',
                     ],
                 },
