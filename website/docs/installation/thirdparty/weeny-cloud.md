@@ -6,4 +6,4 @@ This installation method is maintained by third parties and is not officially su
 
 Deploy Komga on a Weeny.Cloud VM with private HTTPS and separate directories for the library configuration and your books. Create the initial administrator after opening the app.
 
-<a className="button button--primary button--lg" href="https://weeny.cloud/deploy/komga">Deploy on Weeny.Cloud</a>
+[![Deploy on Weeny Cloud](./weeny-cloud-deploy.svg)](https://weeny.cloud/deploy/komga)
