@@ -61,6 +61,7 @@ const sidebars = {
                         'installation/thirdparty/pethost',
                         'installation/thirdparty/zimaos',
                         'installation/thirdparty/simafri',
+                        'installation/thirdparty/weeny-cloud',
                     ],
                 },
                 {
