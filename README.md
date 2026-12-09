@@ -11,7 +11,7 @@ Pull requests are welcome. For major changes, please open an issue first to disc
 
 Contributions adding or updating third-party applications are only accepted if the application meets all of the following criteria:
 
-- **Native Komga REST API:** Must integrate directly with the native Komga REST API (OPDS-only clients are not accepted).
+- **Native Komga REST API:** Must integrate directly with the native Komga REST API (OPDS-only clients and OPDS browsing clients are not accepted).
 - **Free core functionality:** Paid-only apps without a free tier are not accepted. If the application offers paid or premium features, all browsing and reading features must remain completely free without paywalls or restrictions.
 
 ## Repositories
