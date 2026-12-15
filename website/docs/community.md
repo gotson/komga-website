@@ -30,6 +30,7 @@ This page lists third party applications that can be used alongside Komga.
 | [Koharia](https://github.com/Mister-album/Koharia)                       | Android                             | Free, Open source |
 | [Apex Comics](https://apex-comics.uppr.be)                               | Android                             | Freemium          |
 | [Benday](https://bendaycomics.com/komga-app)                             | Android                             | Freemium          |
+| [Lector](https://lector.page)                                            | Android                             | Freemium          |
 | [CDisplayEx](https://www.cdisplayex.com/mobile/)                         | Android                             | Paid*             |
 | [Komic](https://pruizlezcano.github.io/komic/)                           | iOS                                 | Freemium          |
 | [Yomu](https://yomureader.app/)                                          | iOS, macOS                          | Freemium          |
