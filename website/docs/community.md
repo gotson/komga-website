@@ -37,6 +37,7 @@ This page lists third party applications that can be used alongside Komga.
 | [Kava](https://apps.apple.com/app/id6817441940)                          | iOS                                 | Freemium          |
 | [Gutter](https://apps.apple.com/us/app/gutter-comic-reader/id6831270255) | iOS                                 | Freemium          |
 | [Sumi](https://apps.apple.com/app/id6777730252)                          | iOS                                 | Freemium          |
+| [MangaFuru](https://mangafuru.app/en/guides/komga-ios.html)              | iOS                                 | Freemium          |
 | [Panels](https://guides.panels.app/opds/komga)                           | iOS                                 | Paid*             |
 
 _\* Paid apps are normally not listed here, but these were grandfathered in._
