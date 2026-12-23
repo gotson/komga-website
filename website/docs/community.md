@@ -28,6 +28,7 @@ This page lists third party applications that can be used alongside Komga.
 | [MangaBox](https://zpaolo11x.github.io/mangabox/)                        | Windows, macOS, Linux, iOS, Android | Free, Open source |
 | [KMReader](https://kmworks.date/reader/)                                 | iOS, macOS, tvOS, Android           | Free, Open source |
 | [Koharia](https://github.com/Mister-album/Koharia)                       | Android                             | Free, Open source |
+| [Yomibang](https://apps.apple.com/app/id6822228588)                    | iOS, iPadOS                         | Free              |
 | [Apex Comics](https://apex-comics.uppr.be)                               | Android                             | Freemium          |
 | [Benday](https://bendaycomics.com/komga-app)                             | Android                             | Freemium          |
 | [CDisplayEx](https://www.cdisplayex.com/mobile/)                         | Android                             | Paid*             |
